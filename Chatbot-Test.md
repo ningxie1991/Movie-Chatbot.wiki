@@ -9,7 +9,7 @@
 * Show me the pictures of the lead actors of the movie Jurassic Park. 
 * Can you show me the poster of the movie Batman?  
 * Show me an action movie poster. 
-* What's the box office of the movie E.T. the Extra-Terrestrial?
+* What's the box office of the movie Peaceful Warrior?
 
 
 > New thread: Who is the director of the Batman movie? <br />
@@ -36,5 +36,5 @@
 > New thread: Show me an action movie poster. <br />
 > Response: Avatar 2 (wd:Q3604746) image:1237/rm2623022848
 
-> New thread: What's the box office of the movie E.T. the Extra-Terrestrial? <br />
-> Response: There are a few results, for example, 361300000, 85286814, and 182581610.
+> New thread: What's the box office of the movie Peaceful Warrior? <br />
+> Response: 4300000 - according to the crowd, who had an inter-rater agreement of 0.24 in this batch; the answer distribution for this task was 3 support vote(s) and 0 reject vote(s).
